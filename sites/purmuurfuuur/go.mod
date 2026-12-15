@@ -2,6 +2,4 @@ module github.com/raviwu/websites/sites/purmuurfuuur
 
 go 1.26.1
 
-require (
-	github.com/CaiJimmy/hugo-theme-stack/v4 v4.0.3 // indirect
-)
+require github.com/CaiJimmy/hugo-theme-stack/v4 v4.0.4 // indirect
